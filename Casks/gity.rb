@@ -1,6 +1,6 @@
 cask "gity" do
-  version "1.1.1"
-  sha256 "8ff6e97b71c72a1c8cfd784317ea046b5cd608eeb2d3763eb1b36dbb85dd3df8"
+  version "1.1.2"
+  sha256 "dea0bb3c3940372fb9a18b274dc729e861284e8cbf8b9e8f26d5bcafdc75455e"
 
   url "https://github.com/dongri/gity/releases/download/v#{version}/GitY.dmg"
   name "GitY"

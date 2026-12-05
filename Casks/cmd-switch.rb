@@ -1,6 +1,6 @@
 cask "cmd-switch" do
-  version "1.0.7"
-  sha256 "4760ea6e54ea647023f77bb5fc83c29b2edaaa4de40f0a1b4c3e3cd6f8ba70aa"
+  version "1.0.8"
+  sha256 "f2d5e65e4b9225f5d826d800bd55a78748e2de1c875cd7db9f1e047724d7c5ca"
 
   url "https://github.com/dongri/cmd-switch/releases/download/v#{version}/CmdSwitch.dmg"
   name "CmdSwitch"

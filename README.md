@@ -47,3 +47,18 @@ $ brew tap dongri/tap
 $ brew install --cask cmd-switch
 ```
 
+## Termi
+
+A fast, minimal, GPU-rendered terminal emulator
+
+```
+$ brew install --cask dongri/tap/termi
+```
+
+or
+
+```
+$ brew tap dongri/tap
+$ brew install --cask termi
+```
+

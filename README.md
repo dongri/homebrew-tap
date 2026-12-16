@@ -2,6 +2,11 @@
 
 ```
 $ brew tap dongri/tap
+
+$ brew install coins
+$ brew install --cask gity
+$ brew install --cask cmd-switch
+$ brew install --cask termi
 ```
 
 ## Coins

@@ -1,6 +1,6 @@
 cask "termi" do
-  version "0.1.6"
-  sha256 "c869f9a6083ed50daefd117874488aeed9ce8c0380e33b1eb737779dee5286ab"
+  version "0.1.7"
+  sha256 "a7e3ec2d6aaded2e26b72cba7ffaa4bda8fd85ac872a08a7f671d649e85755d0"
 
   url "https://github.com/dongri/termi/releases/download/v#{version}/Termi-v#{version}.dmg"
   name "Termi"
